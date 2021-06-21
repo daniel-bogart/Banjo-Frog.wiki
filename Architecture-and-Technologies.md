@@ -1,3 +1,3 @@
 1. Javascript for the game's logic.
-2. CSS and HTML to show the game itself.
-3. Webpack for bundling files
+2. Webpack for bundling files
+3. CSS / HTML to show the game itself.
