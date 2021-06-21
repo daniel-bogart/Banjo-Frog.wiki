@@ -1,1 +1,1 @@
-Welcome to the Banjo-Frog wiki!
+# Welcome to the Banjo-Frog wiki!
